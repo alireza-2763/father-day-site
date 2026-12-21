@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>روزت مبارک پدر عزیزم</title>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- پرده خوشامدگویی و باز شدن سینمایی سایت -->
+  <div class="splash" id="splash" aria-hidden="false">
+    <div class="splash-glow"></div>
+    <div class="splash-content">
+      <div class="splash-seal">👑</div>
+      <p class="splash-kicker">یک هدیه کوچک برای بهترین مرد زندگی</p>
+      <h1 class="splash-title">روز پدر مبارک</h1>
+      <button class="splash-btn" id="enterBtn" type="button">ورود به صفحه تبریک</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <main class="container" id="mainSite">
+    <div class="badge">✨ به مناسبت روز پدر ✨</div>
+
+    <!-- اگر می‌خواهید عکس بگذارید، فایل را در پوشه assets با نام dad.jpg ذخیره کنید و تگ img را از حالت کامنت خارج کنید -->
+    <div class="photo-box">
+      <!-- <img src="assets/dad.jpg" alt="پدر عزیزم" /> -->
+      <span>👑</span>
+    </div>
+
+    <h1 class="hero-title">روزت مبارک، قهرمانِ من</h1>
+    <p class="subtitle">
+      ممنون برای تمام زحمت‌ها، صبرها و حمایت‌های همیشگی‌ات. یک پیام کوچک و صمیمی برایت آماده کرده‌ام.
+    </p>
+
+    <button class="btn" id="openBtn" type="button">باز کردن نامه 💌</button>
+
+    <section class="wishes">
+      <h2>۳ دلیل که همیشه به تو افتخار می‌کنم</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">🛡️</div>
+          <h3>پناه امن</h3>
+          <p>در سخت‌ترین لحظه‌ها همیشه حضور تو آرامش‌بخش بوده.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🌟</div>
+          <h3>الگوی واقعی</h3>
+          <p>تلاش، صداقت و معرفت را از تو یاد گرفتم.</p>
+        </div>
+        <div class="card">
+          <div class="icon">❤️</div>
+          <h3>قلب مهربان</h3>
+          <p>پشت تمام جدیت‌ها، همیشه محبتت را حس کردم.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="btn-secondary" id="confettiBtn" type="button">دوباره جشن بگیر 🎉</button>
+    </div>
+
+    <footer class="footer">ساخته شده با عشق برای بهترین پدر دنیا</footer>
+  </main>
+
+  <!-- پنجره شناور / مودال جداگانه برای نامه -->
+  <div class="modal-backdrop" id="letterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" type="button" aria-label="بستن نامه">✕</button>
+      <div class="modal-badge">💌 نامه اختصاصی</div>
+      <h2 id="modalTitle">پدر عزیزم،</h2>
+      <div class="modal-body">
+        <p>
+          شاید همیشه به زبان نیاورم، اما قدردان تمام لحظه‌هایی هستم که با آرامش، قدرت و مهربانی کنار من بودی.
+          تو همیشه تکیه‌گاه امن زندگی من بودی و هستی.
+        </p>
+        <p>
+          آرزو می‌کنم همیشه سلامت، شاد و سرفراز باشی و سایه‌ات سال‌های سال روی سر من باشد.
+        </p>
+        <div class="signature">دوستدار همیشگی تو، علیرضا ❤️</div>
+      </div>
+      <button class="btn modal-done-btn" id="doneModalBtn" type="button">بستن نامه</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
